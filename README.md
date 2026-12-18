@@ -1,10 +1,35 @@
-# coark-project-init
+# 共智方舟 CoArk · Codex 技能合集
 
-**共智方舟 CoArk · 明宗钊**　|　[MIT License](LICENSE)　|　[查看 Skill 原文](skills/coark-project-init/SKILL.md)
+**明宗钊**　|　[MIT License](LICENSE)　|　[github.com/stevenming/coark](https://github.com/stevenming/coark)
+
+每个 Skill 存放在 `skills/` 下的独立目录中，可以按需安装，单独使用。
+
+## 技能目录
+
+| Skill | 用途 | 示例 |
+| --- | --- | --- |
+| [`coark-project-init`](skills/coark-project-init/SKILL.md) | 根据项目需要规划工作目录，确认后生成目录和协作说明 | [会员需求调研](#会员需求调研) |
+
+## 在 Codex 中安装
+
+把下面这行发给 Codex，即可安装项目初始化技能。
+
+```text
+$skill-installer 请从 stevenming/coark 安装 skills/coark-project-init
+```
+
+也可以手动[下载仓库](https://github.com/stevenming/coark/archive/refs/heads/main.zip)，将 [coark-project-init 文件夹](skills/coark-project-init/) 复制到以下两个位置之一。已有同名 Skill 时，先比较版本，保留自己的修改。
+
+| 使用范围 | 安装后的文件位置 |
+| --- | --- |
+| 个人使用 | `~/.agents/skills/coark-project-init/SKILL.md` |
+| 仅当前项目 | `<项目根目录>/.agents/skills/coark-project-init/SKILL.md` |
+
+在新会话中输入 `$coark-project-init` 即可调用。如果没有看到新技能，重启 Codex 后再试。详见 [Codex 技能文档](https://developers.openai.com/codex/skills/)。
+
+## 会员需求调研
 
 给 Codex 一段项目介绍，让它帮你规划工作目录。它会先列出建议保留和省略的目录，等你确认后再创建文件，并把每个目录的用途写进说明文档。
-
-## 先看一个例子
 
 假设你要为一家行业协会做会员需求调研。在 Codex 中输入下面这段话。
 
@@ -32,24 +57,7 @@ member-research/
 
 如果后来有三个人分工、每周需要对进度，就可以在确认方案时加上 `ops/project_management/`。如果只是写一篇短文，也可以只留素材和稿件两个目录。各模块都按实际需要选用。
 
-## 在 Codex 中安装
-
-在 Codex 对话框中发送下面这行指令。
-
-```text
-$skill-installer 请安装 https://github.com/stevenming/coark-project-init/tree/main/skills/coark-project-init
-```
-
-也可以手动下载仓库，将 [coark-project-init 文件夹](skills/coark-project-init/) 复制到以下两个位置之一。已有同名 Skill 时，先比较版本，保留自己的修改。
-
-| 使用范围 | 安装后的文件位置 |
-| --- | --- |
-| 个人使用 | `~/.agents/skills/coark-project-init/SKILL.md` |
-| 仅当前项目 | `<项目根目录>/.agents/skills/coark-project-init/SKILL.md` |
-
-在新会话中输入 `$coark-project-init` 即可调用。如果没有看到新技能，重启 Codex 后再试。详见 [Codex 技能文档](https://developers.openai.com/codex/skills/)。
-
-## 适用范围
+### 项目初始化技能的适用范围
 
 - **新项目**　说明项目目标、已有材料、交付物和协作方式即可。代码项目也可以按需选择 `src/`、`tests/` 和 `docs/`。
 - **已有资料**　先检查目标位置，遇到同名文件就停下来确认。整理旧仓库、迁移文件和自动提交不在默认流程中。
